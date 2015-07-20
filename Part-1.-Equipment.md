@@ -8,7 +8,7 @@ Here is a list of all the equipment that we will be using in this tutorial with 
     (http://www.amazon.com/gp/product/B00HFMNZP8/)
 - **Micro-USB to USB Cable**
     (http://www.amazon.com/Anker-Android-Samsung-Motorola-Blackberry/dp/B00MLP6HLS)
-- **Mini Breadboard*
+- **Mini Breadboard**
     (http://www.amazon.com/SODIAL-Solderless-Prototype-Breadboard-Arduino/dp/B00LO2UDLO/)
 - **Grove Temperature & Humidity Sensor Pro**
     (http://www.seeedstudio.com/depot/Grove-TemperatureHumidity-Sensor-Pro-p-838.html)
