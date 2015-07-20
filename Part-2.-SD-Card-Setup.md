@@ -12,7 +12,7 @@ Wait for the Yun to boot - it takes about a minute. You'll know it's finished wh
 
 While connected to the Yun's Wifi, go to 192.168.240.1 into your browser address bar. You should see a page that looks like this:
 
-![yunpage](https://cloud.githubusercontent.com/assets/10930201/8786224/6c138d68-2ef2-11e5-8fdc-74f9f7e11ba9.png)
+![yunpage](https://cloud.githubusercontent.com/assets/10930201/8786378/6704847a-2ef3-11e5-8e68-69c3cb7f47ad.png)
 
 The password is "arduino". On the following page, look for an orange RESET button - click it and wait for the Yun to reboot.
 
