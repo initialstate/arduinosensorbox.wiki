@@ -5,24 +5,22 @@
 
 ![arduinoyunmainpic](https://cloud.githubusercontent.com/assets/10930201/8780088/642f0972-2ecc-11e5-9c3f-3195ac4f5da8.png)
 
-*UPDATE July 16, 2015: Emoji support added to the dashboard and other data visualizations*
+Want a completely autonomous way to monitor rooms in your home (or even somewhere like your porch)? Want to see both your room's instantaneous status and how it's been doing over the past month? What if your child has been leaving the lights on when they're not in a room while you're at work? What if all you needed was an internet connection to check on your home or office?
 
-How do you take a perfectly good beer or wine fridge and make it awesome? A good start is to have your refrigerator tell you how many bottles are in it, when the door is open or closed, and the temperature inside your fridge. What is even better is to have that information available to you at all times on your laptop, tablet, and phone. You can know when your 17-year-old nephew steals your beer. You can know just how many beers you drank last month. You can know if you need to restock while you are walking down the store aisle. 
-
-Thanks to new, simple-to-use Internet of Things (IoT) technologies, anyone can transform their beer or wine fridge into the envy of the neighborhood in a matter of minutes. 
+Well lucky for you, monitoring your home is not only easy to do, it's cheap too.
 
 ```
 Project level: Beginner
-Approximate time to complete: 30 minutes
-Data points produced per month: 50,000
+Approximate time to complete: 1 hour
+Data points produced per month: 259,200
 ```
 
 In this step-by-step tutorial, you will:
-- setup a Wii balance board as a scale to detect the number of bottles inside your refrigerator
-- wire up a door sensor to detect when your refrigerator door is open or closed
-- wire up a temperature sensor to capture the temperature inside your refrigerator
-- use a Raspberry Pi (http://www.raspberrypi.org) to stream this captured information to a cloud service ([https://www.initialstate.com](https://www.initialstate.com/?utm_source=github&utm_medium=github&utm_campaign=beerfridge))
-- turn that information into your personal refrigerator dashboard that you can access on your laptop or mobile device
+- wire up a light sensor to detect whether or not a light is on in the room
+- wire up a temperature/humidity sensor to capture the temperature and humidity levels and calculate heat index inside of your room
+- wire up a motion sensor to tell when someone is in the room
+- use an Arduino Yun (https://www.arduino.cc/en/Main/ArduinoBoardYun) to stream this captured information to a cloud service ([https://www.initialstate.com](https://www.initialstate.com/?utm_source=github&utm_medium=github&utm_campaign=beerfridge))
+- turn that information into your personal home dashboard that you can access on your laptop or mobile device
 
 
 [Part 1: Equipment >>](Part 1. Equipment)
