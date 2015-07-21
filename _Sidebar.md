@@ -5,7 +5,7 @@
 - [**Part 2**: Setting up the Yun](Part-2.-Setting-Up-The-Yun)
     - [SD Card Setup](Part-2.-SD-Card-Setup)
     - [Connecting To WiFi](Part-2.-Connecting-To-WiFi)
-    - [Installing the Arduino IDE and Libraries](Part-2.-Installing-Libraries)
+    - [Installing the Arduino IDE and Libraries](Part-2.-Installing-the-Arduino-IDE-and-Libraries)
     - [Final Destination](Part-2.-Final-Destination)
 - [**Part 3**: Adding Sensors](Part-3.-Adding-Sensors)
     - [Wiring the Circuits](Part-3.-Wiring-the-Circuits)
