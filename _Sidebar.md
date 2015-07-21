@@ -8,7 +8,7 @@
     - [Installing the Arduino IDE and Libraries](Part-2.-Installing-the-Arduino-IDE-and-Libraries)
 - [**Part 3**: Adding Sensors](Part-3.-Adding-Sensors)
     - [Wiring the Circuits](Part-3.-Wiring-the-Circuits)
-    - [Temperature/Humidity Sensor](Part-3.-Temperature-Humidity-Sensor)
+    - [Temperature and Humidity Sensor](Part-3.-Temperature-and-Humidity-Sensor)
     - [PIR Motion Sensor](Part-3.-PIR-Motion-Sensor)
     - [Light Sensor](Part-3.-Light-Sensor)
 - [**Part 4**: Putting it All Together](Part-4.-Putting-it-All-Together)
