@@ -10,4 +10,6 @@ WIRELESS PARAMETERS is the section we're most concerned with. This is where you 
 
 > **NOTE**: Once the Yun is connected to a wireless network, you can obtain its IP address by entering 192.168.240.1 in your browser address bar _or_ by entering arduino.local, but you must be connected to the same wireless network. This will allow you to SSH into the Linux part of the Yun. We are not going to do that in this tutorial, but you can read more on it here: https://www.arduino.cc/en/Tutorial/LinuxCLI
 
+If you ever need to change the Yun's WiFi settings but don't have access to the wireless network it automatically connects to, you can press the WiFi reset button. _You need to hold the button for somewhere between 5-30 seconds and no longer_ or it will be reset to factory settings.
+
 [<< Part 2: SD Card Setup](Part-2.-SD-Card-Setup) - [Part 2: Installing Libraries >>](Part-2.-Installing-Libraries)
