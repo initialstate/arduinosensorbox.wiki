@@ -29,4 +29,4 @@ You will want to step through the Waves tutorial to familiarize yourself with ho
 
 You are now ready to start streaming real data from your sensor box.
 
-[<< Part 4: Putting it All Together](Part-4.-Putting-it-All-Together) - [Part 4: The Final Script >>](Part-4.-The-Final-Script)
+[<< Part 4: Putting it All Together](Part-4.-Putting-it-All-Together) - [Part 4: The Final Sketch >>](Part-4.-The-Final-Sketch)
