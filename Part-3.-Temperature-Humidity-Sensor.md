@@ -4,7 +4,7 @@ We already installed the temperature/humidity sensor library. It actually contai
 
 _https://github.com/InitialState/arduinosensorbox/blob/master/DHTtester.ino_
 
-```
+```arduino
 // Example testing sketch for various DHT humidity/temperature sensors
 // Written by ladyada, public domain
 
