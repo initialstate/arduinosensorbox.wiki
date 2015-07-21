@@ -3,7 +3,7 @@
 Now let's test the motion sensor. It goes HIGH if motion is detected.
 
 You'll find the test script here:
-https://github.com/InitialState/arduinosensorbox/blob/master/motiontester.ino
+_https://github.com/InitialState/arduinosensorbox/blob/master/motiontester.ino_
 
 ```arduino
 #define PIR_MOTION_SENSOR 3//Use pin 3 to receive the signal from the module 
