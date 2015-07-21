@@ -9,6 +9,6 @@ An Arduino is perfect for this because it will run whatever sketch was last uplo
 
 A lot of sensors can be difficult to hook up without a large breadboard, and many of them require extra resistors or capacitors. Grove sensors don't have these issues because they have an easy breakout connector, and any required resistors and capacitors are already attached to the sensor board. 
 
-That being said, there are many different ways that you could implement this project, but I'm going to walk through how I set up my sensor box using a Yun and Grove.
+That being said, there are many different ways that you could implement this project, but I'm going to walk through how I set up my sensor box using a Yun and Grove sensors.
 
 [<< Part 1: Equipment](Part 1. Equipment) - [Part 2: SD Card Setup >>](Part-2.-SD-Card-Setup)
