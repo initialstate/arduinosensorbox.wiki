@@ -14,4 +14,4 @@ The light sensor is our only analog sensor, so connect SIG to A0 using a female-
 
 Power on your Yun once the circuits are wired up.
     
-[<< Part 3: Adding Sensors](Part-3.-Adding-Sensors) - [Part 3: [Temperature/Humidity Sensor >>](Part-3.-Temperature-Humidity-Sensor)
+[<< Part 3: Adding Sensors](Part-3.-Adding-Sensors) - [Part 3: Temperature/Humidity Sensor >>](Part-3.-Temperature-Humidity-Sensor)
