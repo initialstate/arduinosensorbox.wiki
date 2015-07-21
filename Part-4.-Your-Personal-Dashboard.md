@@ -12,4 +12,4 @@ This sensor box would also be useful to place in a garage or room where you may 
 
 This final section will show you how I crammed the Yun, breadboard and sensors into a convenient little box.
 
-[<< Part 4: The Final Script](Part-4.-The-Final-Script) - [Part 4: Put it in a Box >>](Part-4.-Put-it-in-a-Box)
+[<< Part 4: The Final Sketch](Part-4.-The-Final-Sketch) - [Part 4: Put it in a Box >>](Part-4.-Put-it-in-a-Box)
