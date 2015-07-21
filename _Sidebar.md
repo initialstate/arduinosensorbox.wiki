@@ -13,5 +13,6 @@
     - [Light Sensor](Part-3.-Light-Sensor)
 - [**Part 4**: Putting it All Together](Part-4.-Putting-it-All-Together)
     - [Initial State](Part-4.-Initial-State)
-    - [The Final Sketch](Part-4.-The-Final-Sketch)
+    - [The Final Script](Part-4.-The-Final-Script)
     - [Your Personal Dashboard](Part-4.-Your-Personal-Dashboard)
+    - [Put it in a Box](Part-4.-Put-it-in-a-Box)
