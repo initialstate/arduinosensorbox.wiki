@@ -15,7 +15,7 @@ Every time you create a data stream, that access key will direct that data strea
 Copy this key because we need it for our test and our final script.
 
 ###Step 3: Run the Example
-Run the test sketch to make sure we can create a data stream to your Initial State account. **Replace line 14 with your access key** and run the following:
+Run the test sketch to make sure we can create a data stream to your Initial State account. **Replace Your_Access_Key on line 14 with your access key** and run the following:
 https://github.com/InitialState/arduino_streamers/blob/master/arduinoyunstream.ino
 
 ###Step 4: Profit
