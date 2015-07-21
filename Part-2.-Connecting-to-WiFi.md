@@ -15,4 +15,4 @@ If you ever need to change the Yun's WiFi settings but don't have access to the 
 ![arduino-yun wifi reset](https://cloud.githubusercontent.com/assets/10930201/8791221/95a1fd38-2f1d-11e5-973e-0f6c44bd738a.png)
 > Arduino Yun WiFi reset button
 
-[<< Part 2: SD Card Setup](Part-2.-SD-Card-Setup) - [Part 2: Installing the Arduino IDE and Libraries >>](Part-2.-Installing-Libraries)
+[<< Part 2: SD Card Setup](Part-2.-SD-Card-Setup) - [Part 2: Installing the Arduino IDE and Libraries >>](Part-2.-Installing-the-Arduino-IDE-and-Libraries)
