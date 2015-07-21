@@ -13,4 +13,4 @@ This library is called "Grove_Temperature_And_Humidity_Sensor". [Go here and dow
 Select the zip file you just downloaded and then click "Choose". All done!
 
 
-[<< Part 2: Connecting to WiFi ](Part-2.-Connecting-to-WiFi) - [**Part 3**: Adding Sensors](Part-3.-Adding-Sensors)
+[<< Part 2: Connecting to WiFi ](Part-2.-Connecting-to-WiFi) - [Part 3: Adding Sensors >>](Part-3.-Adding-Sensors)
