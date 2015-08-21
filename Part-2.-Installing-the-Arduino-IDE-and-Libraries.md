@@ -6,7 +6,7 @@ Now that you have the IDE setup to interact with the Yun, we need to install a l
 
 This particular project only requires you to install one library, but there are all sorts out there that can make your life easier and your code shorter. They are also very easy to install.
 
-This library is called "Grove_Temperature_And_Humidity_Sensor". [Go here and download the zip](https://github.com/Seeed-Studio/Grove_Temperature_And_Humidity_Sensor) by clicking the button in the bottom of the right column. Then go back to the IDE and select _Sketch_ -> _Include Library_ -> _Add .ZIP Library..._.
+This library is called "DHT-Sensor-Library". [Go here and download the zip](https://github.com/adafruit/DHT-sensor-library) by clicking the button in the bottom of the right column. Then go back to the IDE and select _Sketch_ -> _Include Library_ -> _Add .ZIP Library..._.
 
 ![arduinoideaddlibrary](https://cloud.githubusercontent.com/assets/10930201/8791625/d02eb90a-2f22-11e5-8fdf-4c7b41184cbe.png)
 
