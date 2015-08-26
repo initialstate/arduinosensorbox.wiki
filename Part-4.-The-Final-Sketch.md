@@ -52,4 +52,6 @@ Before we run the sketch, let's go through what it is going to do.
 
 Upload the sketch to start your sensor stream!
 
+> Note: If your sketch only starts once you open the Serial Monitor you can fix it by removing any lines with the word "Serial" from the sketch. Of course, this also takes away the ability to debug the sketch. The Yun's Bridge allows us to access another debugging library, however, called the [Console](https://www.arduino.cc/en/Tutorial/ConsoleRead). To use the Console, place **#include <Console.h>** at the top of your sketch with the other #include statements, where the script says **Serial.begin(9600);** you will instead say **Bridge.begin();** and then **Console.begin();** right below it. Then just change "Serial" to "Console" anywhere else. _You must be connected to the Port "Arduino at [IPADDRESS]" to see outputs to the Serial Monitor._
+
 [<< Part 4: Initial State](Part-4.-Initial-State) - [Part 4: Your Personal Dashboard >>](Part-4.-Your-Personal-Dashboard)
