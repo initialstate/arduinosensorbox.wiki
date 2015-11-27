@@ -3,7 +3,7 @@
 Here is a list of all the equipment that we will be using in this tutorial with links to where you can purchase each item.
 
 - **Arduino Yun**
-    (https://store.arduino.cc/product/A000008?language=en)
+    (http://www.arduino.org/products/boards/4-arduino-boards/arduino-yun)
 - **4GB or Larger Micro SD Card (w/Adapter if your computer just has an SD card slot)**
     (http://www.amazon.com/gp/product/B00HFMNZP8/)
 - **Micro-USB to USB Cable**
