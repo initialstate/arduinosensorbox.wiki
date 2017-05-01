@@ -1,3 +1,5 @@
+> Note: Adding an SD card is optional if you only want to use the Arduino IDE for programming.
+
 The Yun is unique from many other Arduino boards because it uses an SD card to boot from. The Yun uses [OpenWRT](https://openwrt.org/) to run it's Linux side and manage WiFi.
 
 Plug your micro SD card into the SD card adapter and plug it into your computer. Make sure that your card is formatted to a FAT (not FAT 32) file system. This can be done from [Disk Utility in Mac OSX](http://www.ehow.com/how_4794433_format-sd-card-mac.html) or from [the Computer window on Windows.](http://www.wikihow.com/Format-an-SD-Card#Format_on_Windows_sub)
