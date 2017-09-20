@@ -1,7 +1,7 @@
-#Arduino Streaming Sensor Box
+# Arduino Streaming Sensor Box
 ---
 
-#Introduction
+# Introduction
 
 ![arduinoyunmainpic](https://cloud.githubusercontent.com/assets/10930201/8780088/642f0972-2ecc-11e5-9c3f-3195ac4f5da8.png)
 
@@ -23,4 +23,4 @@ In this step-by-step tutorial, you will:
 - turn that information into your personal home dashboard that you can access on your laptop or mobile device
 
 
-[Part 1: Equipment >>](Part 1. Equipment)
+[Part 1: Equipment >>](Part-1.-Equipment)
