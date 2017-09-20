@@ -1,4 +1,4 @@
-##Overview
+## Overview
 
 ![Arduino Yun](https://cloud.githubusercontent.com/assets/10930201/8783683/07da6a10-2ee3-11e5-80bd-02e6cb7c3d9e.jpg)
 > _The $55 Arduino Yun_
@@ -11,4 +11,4 @@ A lot of sensors can be difficult to hook up without a large breadboard, and man
 
 That being said, there are many different ways that you could implement this project, but I'm going to walk through how I set up my sensor box using a Yun and Grove sensors.
 
-[<< Part 1: Equipment](Part 1. Equipment) - [Part 2: SD Card Setup >>](Part-2.-SD-Card-Setup)
+[<< Part 1: Equipment](Part-1.-Equipment) - [Part 2: SD Card Setup >>](Part-2.-SD-Card-Setup)
